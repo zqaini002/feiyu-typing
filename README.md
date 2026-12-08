@@ -6,7 +6,7 @@
 
 [下载 Windows v1.0.0](https://github.com/zqaini002/feiyu-typing/releases/download/v1.0.0/FeiyuTyping-v1.0.0-Windows.zip) · [查看发行说明](https://github.com/zqaini002/feiyu-typing/releases/tag/v1.0.0)
 
-解压后运行 `飞羽打字.exe`。首次启动时，复制设备码，向软件提供者领取免费激活码。激活码绑定设备，自签发起有效一个自然月，到期可重新申请。
+解压后运行 `飞羽打字.exe`。首次启动时，复制设备码，发送至 [1610494022@qq.com](mailto:1610494022@qq.com) 领取免费激活码。激活码绑定设备，自签发起有效一个自然月，到期可重新申请。
 
 ## 练习和比赛
 
